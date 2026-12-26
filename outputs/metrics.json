@@ -1,0 +1,873 @@
+{
+  "kpi": {
+    "shipments": 7617,
+    "start": "2021-01-01",
+    "end": "2022-03-31",
+    "revenue": 43561546.0,
+    "profit": 33904446.31,
+    "margin_pct": 77.83113645691088,
+    "boxes": 2901311,
+    "customers": 1232947,
+    "avg_shipment_value": 5718.989891033215,
+    "revenue_per_box": 15.01443519843271,
+    "low_box_shipments_lt50": 728,
+    "low_box_share_pct": 9.557568596560326,
+    "salespeople": 25,
+    "products": 22,
+    "countries": 6
+  },
+  "monthly": [
+    {
+      "Month": "2021-01-01",
+      "revenue": 2957192,
+      "profit": 2372826.16,
+      "boxes": 181079,
+      "shipments": 519,
+      "margin_pct": 80.24,
+      "rev_mom_pct": NaN,
+      "rev_3m_avg": NaN
+    },
+    {
+      "Month": "2021-02-01",
+      "revenue": 3036726,
+      "profit": 2433394.12,
+      "boxes": 186501,
+      "shipments": 544,
+      "margin_pct": 80.13,
+      "rev_mom_pct": 2.69,
+      "rev_3m_avg": NaN
+    },
+    {
+      "Month": "2021-03-01",
+      "revenue": 3190775,
+      "profit": 2466627.86,
+      "boxes": 207839,
+      "shipments": 560,
+      "margin_pct": 77.3,
+      "rev_mom_pct": 5.07,
+      "rev_3m_avg": 3061564.33
+    },
+    {
+      "Month": "2021-04-01",
+      "revenue": 2885253,
+      "profit": 2187363.03,
+      "boxes": 186704,
+      "shipments": 498,
+      "margin_pct": 75.81,
+      "rev_mom_pct": -9.58,
+      "rev_3m_avg": 3037584.67
+    },
+    {
+      "Month": "2021-05-01",
+      "revenue": 2794491,
+      "profit": 2201737.76,
+      "boxes": 177555,
+      "shipments": 489,
+      "margin_pct": 78.79,
+      "rev_mom_pct": -3.15,
+      "rev_3m_avg": 2956839.67
+    },
+    {
+      "Month": "2021-06-01",
+      "revenue": 2626162,
+      "profit": 2005019.6,
+      "boxes": 168603,
+      "shipments": 456,
+      "margin_pct": 76.35,
+      "rev_mom_pct": -6.02,
+      "rev_3m_avg": 2768635.33
+    },
+    {
+      "Month": "2021-07-01",
+      "revenue": 2452835,
+      "profit": 1900863.61,
+      "boxes": 157027,
+      "shipments": 449,
+      "margin_pct": 77.5,
+      "rev_mom_pct": -6.6,
+      "rev_3m_avg": 2624496.0
+    },
+    {
+      "Month": "2021-08-01",
+      "revenue": 2985276,
+      "profit": 2286423.11,
+      "boxes": 193402,
+      "shipments": 520,
+      "margin_pct": 76.59,
+      "rev_mom_pct": 21.71,
+      "rev_3m_avg": 2688091.0
+    },
+    {
+      "Month": "2021-09-01",
+      "revenue": 2361933,
+      "profit": 1876463.04,
+      "boxes": 146986,
+      "shipments": 430,
+      "margin_pct": 79.45,
+      "rev_mom_pct": -20.88,
+      "rev_3m_avg": 2600014.67
+    },
+    {
+      "Month": "2021-10-01",
+      "revenue": 2774107,
+      "profit": 2146532.66,
+      "boxes": 180926,
+      "shipments": 473,
+      "margin_pct": 77.38,
+      "rev_mom_pct": 17.45,
+      "rev_3m_avg": 2707105.33
+    },
+    {
+      "Month": "2021-11-01",
+      "revenue": 2963555,
+      "profit": 2344051.3,
+      "boxes": 187497,
+      "shipments": 519,
+      "margin_pct": 79.1,
+      "rev_mom_pct": 6.83,
+      "rev_3m_avg": 2699865.0
+    },
+    {
+      "Month": "2021-12-01",
+      "revenue": 2940049,
+      "profit": 2300301.26,
+      "boxes": 188125,
+      "shipments": 540,
+      "margin_pct": 78.24,
+      "rev_mom_pct": -0.79,
+      "rev_3m_avg": 2892570.33
+    },
+    {
+      "Month": "2022-01-01",
+      "revenue": 5280919,
+      "profit": 4066155.97,
+      "boxes": 408071,
+      "shipments": 888,
+      "margin_pct": 77.0,
+      "rev_mom_pct": 79.62,
+      "rev_3m_avg": 3728174.33
+    },
+    {
+      "Month": "2022-02-01",
+      "revenue": 2001643,
+      "profit": 1527250.88,
+      "boxes": 152107,
+      "shipments": 347,
+      "margin_pct": 76.3,
+      "rev_mom_pct": -62.1,
+      "rev_3m_avg": 3407537.0
+    },
+    {
+      "Month": "2022-03-01",
+      "revenue": 2310630,
+      "profit": 1789435.95,
+      "boxes": 178889,
+      "shipments": 385,
+      "margin_pct": 77.44,
+      "rev_mom_pct": 15.44,
+      "rev_3m_avg": 3197730.67
+    }
+  ],
+  "forecast_6m": [
+    {
+      "month": "2022-04-01",
+      "forecast_revenue": 3021419.33,
+      "lower_95": 2061877.36,
+      "upper_95": 3980961.31
+    },
+    {
+      "month": "2022-05-01",
+      "forecast_revenue": 2930657.33,
+      "lower_95": 1971115.36,
+      "upper_95": 3890199.31
+    },
+    {
+      "month": "2022-06-01",
+      "forecast_revenue": 2762328.33,
+      "lower_95": 1802786.36,
+      "upper_95": 3721870.31
+    },
+    {
+      "month": "2022-07-01",
+      "forecast_revenue": 2589001.33,
+      "lower_95": 1629459.36,
+      "upper_95": 3548543.31
+    },
+    {
+      "month": "2022-08-01",
+      "forecast_revenue": 3121442.33,
+      "lower_95": 2161900.36,
+      "upper_95": 4080984.31
+    },
+    {
+      "month": "2022-09-01",
+      "forecast_revenue": 2498099.33,
+      "lower_95": 1538557.36,
+      "upper_95": 3457641.31
+    }
+  ],
+  "by_product": [
+    {
+      "Product": "After Nines",
+      "revenue": 2112502,
+      "profit": 1700069.0,
+      "boxes": 93100,
+      "shipments": 355,
+      "customers": 60324,
+      "margin_pct": 80.48,
+      "revenue_share_pct": 4.85
+    },
+    {
+      "Product": "Raspberry Choco",
+      "revenue": 2090242,
+      "profit": 1598227.27,
+      "boxes": 120297,
+      "shipments": 347,
+      "customers": 54280,
+      "margin_pct": 76.46,
+      "revenue_share_pct": 4.8
+    },
+    {
+      "Product": "Almond Choco",
+      "revenue": 2055627,
+      "profit": 783175.8,
+      "boxes": 132547,
+      "shipments": 348,
+      "customers": 57382,
+      "margin_pct": 38.1,
+      "revenue_share_pct": 4.72
+    },
+    {
+      "Product": "99% Dark & Pure",
+      "revenue": 2023070,
+      "profit": 1686989.45,
+      "boxes": 136065,
+      "shipments": 351,
+      "customers": 59680,
+      "margin_pct": 83.39,
+      "revenue_share_pct": 4.64
+    },
+    {
+      "Product": "Organic Choco Syrup",
+      "revenue": 2016707,
+      "profit": 1752850.82,
+      "boxes": 179494,
+      "shipments": 347,
+      "customers": 56377,
+      "margin_pct": 86.92,
+      "revenue_share_pct": 4.63
+    },
+    {
+      "Product": "Fruit & Nut Bars",
+      "revenue": 2013081,
+      "profit": 1822807.92,
+      "boxes": 120426,
+      "shipments": 347,
+      "customers": 57346,
+      "margin_pct": 90.55,
+      "revenue_share_pct": 4.62
+    },
+    {
+      "Product": "Caramel Stuffed Bars",
+      "revenue": 2010407,
+      "profit": 1937339.06,
+      "boxes": 135311,
+      "shipments": 351,
+      "customers": 57990,
+      "margin_pct": 96.37,
+      "revenue_share_pct": 4.62
+    },
+    {
+      "Product": "Spicy Special Slims",
+      "revenue": 2004415,
+      "profit": 1365696.94,
+      "boxes": 110314,
+      "shipments": 342,
+      "customers": 54896,
+      "margin_pct": 68.13,
+      "revenue_share_pct": 4.6
+    },
+    {
+      "Product": "Peanut Butter Cubes",
+      "revenue": 1992060,
+      "profit": 1600123.98,
+      "boxes": 109786,
+      "shipments": 355,
+      "customers": 56492,
+      "margin_pct": 80.33,
+      "revenue_share_pct": 4.57
+    },
+    {
+      "Product": "50% Dark Bites",
+      "revenue": 1991836,
+      "profit": 1661069.29,
+      "boxes": 128703,
+      "shipments": 335,
+      "customers": 52218,
+      "margin_pct": 83.39,
+      "revenue_share_pct": 4.57
+    },
+    {
+      "Product": "Milk Bars",
+      "revenue": 1989078,
+      "profit": 1789965.6,
+      "boxes": 130995,
+      "shipments": 352,
+      "customers": 56236,
+      "margin_pct": 89.99,
+      "revenue_share_pct": 4.57
+    },
+    {
+      "Product": "Choco Coated Almonds",
+      "revenue": 1980566,
+      "profit": 1179996.16,
+      "boxes": 129752,
+      "shipments": 336,
+      "customers": 55236,
+      "margin_pct": 59.58,
+      "revenue_share_pct": 4.55
+    },
+    {
+      "Product": "Manuka Honey Choco",
+      "revenue": 1965089,
+      "profit": 1243388.25,
+      "boxes": 151937,
+      "shipments": 353,
+      "customers": 57759,
+      "margin_pct": 63.27,
+      "revenue_share_pct": 4.51
+    },
+    {
+      "Product": "Eclairs",
+      "revenue": 1955975,
+      "profit": 1631956.76,
+      "boxes": 144651,
+      "shipments": 346,
+      "customers": 52696,
+      "margin_pct": 83.43,
+      "revenue_share_pct": 4.49
+    },
+    {
+      "Product": "85% Dark Bars",
+      "revenue": 1953063,
+      "profit": 1874571.48,
+      "boxes": 122643,
+      "shipments": 349,
+      "customers": 52118,
+      "margin_pct": 95.98,
+      "revenue_share_pct": 4.48
+    },
+    {
+      "Product": "Drinking Coco",
+      "revenue": 1941562,
+      "profit": 1779983.2,
+      "boxes": 99740,
+      "shipments": 341,
+      "customers": 58413,
+      "margin_pct": 91.68,
+      "revenue_share_pct": 4.46
+    },
+    {
+      "Product": "70% Dark Bites",
+      "revenue": 1941037,
+      "profit": 1285603.34,
+      "boxes": 131878,
+      "shipments": 338,
+      "customers": 54554,
+      "margin_pct": 66.23,
+      "revenue_share_pct": 4.46
+    },
+    {
+      "Product": "Smooth Sliky Salty",
+      "revenue": 1934387,
+      "profit": 1583508.23,
+      "boxes": 118141,
+      "shipments": 340,
+      "customers": 57629,
+      "margin_pct": 81.86,
+      "revenue_share_pct": 4.44
+    },
+    {
+      "Product": "White Choc",
+      "revenue": 1913296,
+      "profit": 1883405.6,
+      "boxes": 186815,
+      "shipments": 353,
+      "customers": 52326,
+      "margin_pct": 98.44,
+      "revenue_share_pct": 4.39
+    },
+    {
+      "Product": "Bakers Choco Chips",
+      "revenue": 1906583,
+      "profit": 1517691.0,
+      "boxes": 114380,
+      "shipments": 342,
+      "customers": 53953,
+      "margin_pct": 79.6,
+      "revenue_share_pct": 4.38
+    },
+    {
+      "Product": "Orange Choco",
+      "revenue": 1899212,
+      "profit": 526982.54,
+      "boxes": 192189,
+      "shipments": 345,
+      "customers": 59450,
+      "margin_pct": 27.75,
+      "revenue_share_pct": 4.36
+    },
+    {
+      "Product": "Mint Chip Choco",
+      "revenue": 1871751,
+      "profit": 1699044.62,
+      "boxes": 112147,
+      "shipments": 344,
+      "customers": 55592,
+      "margin_pct": 90.77,
+      "revenue_share_pct": 4.3
+    }
+  ],
+  "by_category": [
+    {
+      "Category": "Bars",
+      "revenue": 21746501,
+      "profit": 16820302.97,
+      "boxes": 1435141,
+      "shipments": 3816,
+      "customers": 621656,
+      "margin_pct": 77.35,
+      "revenue_share_pct": 49.92
+    },
+    {
+      "Category": "Bites",
+      "revenue": 13978391,
+      "profit": 10424515.47,
+      "boxes": 848184,
+      "shipments": 2407,
+      "customers": 386416,
+      "margin_pct": 74.58,
+      "revenue_share_pct": 32.09
+    },
+    {
+      "Category": "Other",
+      "revenue": 7836654,
+      "profit": 6659627.87,
+      "boxes": 617986,
+      "shipments": 1394,
+      "customers": 224875,
+      "margin_pct": 84.98,
+      "revenue_share_pct": 17.99
+    }
+  ],
+  "by_country": [
+    {
+      "Geo": "New Zealand",
+      "revenue": 7435918,
+      "profit": 5749975.03,
+      "boxes": 493139,
+      "shipments": 1292,
+      "customers": 205225,
+      "margin_pct": 77.33,
+      "revenue_share_pct": 17.07
+    },
+    {
+      "Geo": "Canada",
+      "revenue": 7350091,
+      "profit": 5746410.39,
+      "boxes": 491482,
+      "shipments": 1293,
+      "customers": 214720,
+      "margin_pct": 78.18,
+      "revenue_share_pct": 16.87
+    },
+    {
+      "Geo": "India",
+      "revenue": 7310254,
+      "profit": 5697380.42,
+      "boxes": 490374,
+      "shipments": 1261,
+      "customers": 207806,
+      "margin_pct": 77.94,
+      "revenue_share_pct": 16.78
+    },
+    {
+      "Geo": "Australia",
+      "revenue": 7263151,
+      "profit": 5634574.82,
+      "boxes": 482536,
+      "shipments": 1262,
+      "customers": 205567,
+      "margin_pct": 77.58,
+      "revenue_share_pct": 16.67
+    },
+    {
+      "Geo": "UK",
+      "revenue": 7189609,
+      "profit": 5608487.16,
+      "boxes": 470021,
+      "shipments": 1267,
+      "customers": 205411,
+      "margin_pct": 78.01,
+      "revenue_share_pct": 16.5
+    },
+    {
+      "Geo": "USA",
+      "revenue": 7012523,
+      "profit": 5467618.49,
+      "boxes": 473759,
+      "shipments": 1242,
+      "customers": 194218,
+      "margin_pct": 77.97,
+      "revenue_share_pct": 16.1
+    }
+  ],
+  "by_region": [
+    {
+      "Region": "APAC",
+      "revenue": 22009323,
+      "profit": 17081930.27,
+      "boxes": 1466049,
+      "shipments": 3815,
+      "customers": 618598,
+      "margin_pct": 77.61,
+      "revenue_share_pct": 50.52
+    },
+    {
+      "Region": "Americas",
+      "revenue": 14362614,
+      "profit": 11214028.88,
+      "boxes": 965241,
+      "shipments": 2535,
+      "customers": 408938,
+      "margin_pct": 78.08,
+      "revenue_share_pct": 32.97
+    },
+    {
+      "Region": "Europe",
+      "revenue": 7189609,
+      "profit": 5608487.16,
+      "boxes": 470021,
+      "shipments": 1267,
+      "customers": 205411,
+      "margin_pct": 78.01,
+      "revenue_share_pct": 16.5
+    }
+  ],
+  "by_salesperson": [
+    {
+      "Salesperson": "Wilone OKielt",
+      "revenue": 1914157,
+      "profit": 1486466.8,
+      "boxes": 126830,
+      "shipments": 308,
+      "customers": 48264,
+      "margin_pct": 77.66,
+      "revenue_share_pct": 4.39
+    },
+    {
+      "Salesperson": "Gunar Cockshoot",
+      "revenue": 1899436,
+      "profit": 1472943.51,
+      "boxes": 124781,
+      "shipments": 315,
+      "customers": 51419,
+      "margin_pct": 77.55,
+      "revenue_share_pct": 4.36
+    },
+    {
+      "Salesperson": "Roddy Speechley",
+      "revenue": 1892163,
+      "profit": 1497151.93,
+      "boxes": 122679,
+      "shipments": 310,
+      "customers": 53677,
+      "margin_pct": 79.12,
+      "revenue_share_pct": 4.34
+    },
+    {
+      "Salesperson": "Madelene Upcott",
+      "revenue": 1859305,
+      "profit": 1433732.63,
+      "boxes": 129665,
+      "shipments": 312,
+      "customers": 50918,
+      "margin_pct": 77.11,
+      "revenue_share_pct": 4.27
+    },
+    {
+      "Salesperson": "Karlen McCaffrey",
+      "revenue": 1844955,
+      "profit": 1433524.46,
+      "boxes": 129331,
+      "shipments": 308,
+      "customers": 46304,
+      "margin_pct": 77.7,
+      "revenue_share_pct": 4.24
+    },
+    {
+      "Salesperson": "Dennison Crosswaite",
+      "revenue": 1802150,
+      "profit": 1399428.43,
+      "boxes": 117254,
+      "shipments": 307,
+      "customers": 49651,
+      "margin_pct": 77.65,
+      "revenue_share_pct": 4.14
+    },
+    {
+      "Salesperson": "Van Tuxwell",
+      "revenue": 1801023,
+      "profit": 1402731.86,
+      "boxes": 117764,
+      "shipments": 314,
+      "customers": 54121,
+      "margin_pct": 77.89,
+      "revenue_share_pct": 4.13
+    },
+    {
+      "Salesperson": "Barr Faughny",
+      "revenue": 1794940,
+      "profit": 1392946.6,
+      "boxes": 114532,
+      "shipments": 304,
+      "customers": 46378,
+      "margin_pct": 77.6,
+      "revenue_share_pct": 4.12
+    },
+    {
+      "Salesperson": "Dotty Strutley",
+      "revenue": 1785091,
+      "profit": 1367864.03,
+      "boxes": 119281,
+      "shipments": 304,
+      "customers": 49834,
+      "margin_pct": 76.63,
+      "revenue_share_pct": 4.1
+    },
+    {
+      "Salesperson": "Ches Bonnell",
+      "revenue": 1780660,
+      "profit": 1390006.83,
+      "boxes": 122725,
+      "shipments": 300,
+      "customers": 50423,
+      "margin_pct": 78.06,
+      "revenue_share_pct": 4.09
+    },
+    {
+      "Salesperson": "Kelci Walkden",
+      "revenue": 1775473,
+      "profit": 1362062.98,
+      "boxes": 120988,
+      "shipments": 310,
+      "customers": 50054,
+      "margin_pct": 76.72,
+      "revenue_share_pct": 4.08
+    },
+    {
+      "Salesperson": "Rafaelita Blaksland",
+      "revenue": 1750105,
+      "profit": 1384371.6,
+      "boxes": 112103,
+      "shipments": 302,
+      "customers": 47627,
+      "margin_pct": 79.1,
+      "revenue_share_pct": 4.02
+    },
+    {
+      "Salesperson": "Oby Sorrel",
+      "revenue": 1740368,
+      "profit": 1332642.26,
+      "boxes": 119178,
+      "shipments": 300,
+      "customers": 52357,
+      "margin_pct": 76.57,
+      "revenue_share_pct": 4.0
+    },
+    {
+      "Salesperson": "Jehu Rudeforth",
+      "revenue": 1734047,
+      "profit": 1339594.76,
+      "boxes": 112079,
+      "shipments": 301,
+      "customers": 49961,
+      "margin_pct": 77.25,
+      "revenue_share_pct": 3.98
+    },
+    {
+      "Salesperson": "Camilla Castle",
+      "revenue": 1726746,
+      "profit": 1342180.18,
+      "boxes": 117198,
+      "shipments": 306,
+      "customers": 50769,
+      "margin_pct": 77.73,
+      "revenue_share_pct": 3.96
+    },
+    {
+      "Salesperson": "Beverie Moffet",
+      "revenue": 1714888,
+      "profit": 1337618.08,
+      "boxes": 111442,
+      "shipments": 305,
+      "customers": 54629,
+      "margin_pct": 78.0,
+      "revenue_share_pct": 3.94
+    },
+    {
+      "Salesperson": "Gigi Bohling",
+      "revenue": 1711066,
+      "profit": 1340657.4,
+      "boxes": 113382,
+      "shipments": 304,
+      "customers": 47020,
+      "margin_pct": 78.35,
+      "revenue_share_pct": 3.93
+    },
+    {
+      "Salesperson": "Marney OBreen",
+      "revenue": 1678971,
+      "profit": 1310136.18,
+      "boxes": 111991,
+      "shipments": 301,
+      "customers": 49471,
+      "margin_pct": 78.03,
+      "revenue_share_pct": 3.85
+    },
+    {
+      "Salesperson": "Andria Kimpton",
+      "revenue": 1674302,
+      "profit": 1352819.6,
+      "boxes": 107801,
+      "shipments": 312,
+      "customers": 50304,
+      "margin_pct": 80.8,
+      "revenue_share_pct": 3.84
+    },
+    {
+      "Salesperson": "Mallorie Waber",
+      "revenue": 1642816,
+      "profit": 1298875.82,
+      "boxes": 108832,
+      "shipments": 300,
+      "customers": 45816,
+      "margin_pct": 79.06,
+      "revenue_share_pct": 3.77
+    },
+    {
+      "Salesperson": "Kaine Padly",
+      "revenue": 1631707,
+      "profit": 1268231.64,
+      "boxes": 107898,
+      "shipments": 288,
+      "customers": 46381,
+      "margin_pct": 77.72,
+      "revenue_share_pct": 3.75
+    },
+    {
+      "Salesperson": "Husein Augar",
+      "revenue": 1612394,
+      "profit": 1262325.28,
+      "boxes": 108701,
+      "shipments": 298,
+      "customers": 47443,
+      "margin_pct": 78.29,
+      "revenue_share_pct": 3.7
+    },
+    {
+      "Salesperson": "Curtice Advani",
+      "revenue": 1607249,
+      "profit": 1228989.73,
+      "boxes": 108757,
+      "shipments": 298,
+      "customers": 44645,
+      "margin_pct": 76.47,
+      "revenue_share_pct": 3.69
+    },
+    {
+      "Salesperson": "Brien Boise",
+      "revenue": 1602559,
+      "profit": 1241127.51,
+      "boxes": 107728,
+      "shipments": 307,
+      "customers": 51929,
+      "margin_pct": 77.45,
+      "revenue_share_pct": 3.68
+    },
+    {
+      "Salesperson": "Jan Morforth",
+      "revenue": 1584975,
+      "profit": 1226016.21,
+      "boxes": 108391,
+      "shipments": 303,
+      "customers": 43552,
+      "margin_pct": 77.35,
+      "revenue_share_pct": 3.64
+    }
+  ],
+  "by_team": [
+    {
+      "Team": "Delish",
+      "revenue": 13853154,
+      "profit": 10757557.92,
+      "boxes": 924416,
+      "shipments": 2421,
+      "customers": 384142,
+      "margin_pct": 77.65,
+      "revenue_share_pct": 31.8
+    },
+    {
+      "Team": "Yummies",
+      "revenue": 12530371,
+      "profit": 9725963.12,
+      "boxes": 833351,
+      "shipments": 2156,
+      "customers": 345370,
+      "margin_pct": 77.62,
+      "revenue_share_pct": 28.76
+    },
+    {
+      "Team": "Jucies",
+      "revenue": 10270393,
+      "profit": 8008076.26,
+      "boxes": 687805,
+      "shipments": 1837,
+      "customers": 309608,
+      "margin_pct": 77.97,
+      "revenue_share_pct": 23.58
+    },
+    {
+      "Team": "",
+      "revenue": 6907628,
+      "profit": 5412849.01,
+      "boxes": 455739,
+      "shipments": 1203,
+      "customers": 193827,
+      "margin_pct": 78.36,
+      "revenue_share_pct": 15.86
+    }
+  ],
+  "by_size": [
+    {
+      "Size": "LARGE",
+      "revenue": 23948351,
+      "profit": 18045968.39,
+      "boxes": 1521174,
+      "shipments": 4153,
+      "customers": 678513,
+      "margin_pct": 75.35,
+      "revenue_share_pct": 54.98
+    },
+    {
+      "Size": "SMALL",
+      "revenue": 19613195,
+      "profit": 15858477.92,
+      "boxes": 1380137,
+      "shipments": 3464,
+      "customers": 554434,
+      "margin_pct": 80.86,
+      "revenue_share_pct": 45.02
+    }
+  ]
+}
